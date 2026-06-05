@@ -1,0 +1,99 @@
+body {
+  background: #f8fbff;
+  font-family: Arial, sans-serif;
+}
+
+.itr-container {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.itr-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.itr-header h1 {
+  color: #2563eb;
+  font-size: 28px;
+}
+
+.itr-header p {
+  color: #64748b;
+}
+
+/* Card */
+.itr-card {
+  background: #fff;
+  width: 420px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.1);
+  border: 1px solid #e5eaf2;
+}
+
+/* Input */
+.input-section label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.input-section input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+}
+
+.input-section input:focus {
+  border-color: #2563eb;
+}
+
+/* Result Box */
+.result-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.result-item {
+  flex: 1;
+  background: #f1f7ff;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.result-item h3 {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.result-item h2 {
+  color: #2563eb;
+  margin-top: 5px;
+}
+
+/* Info Box */
+.info-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 10px;
+}
+
+.info-box h3 {
+  color: #1d4ed8;
+}
+
+.info-box p {
+  font-size: 13px;
+  color: #475569;
+}
